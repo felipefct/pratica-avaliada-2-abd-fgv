@@ -15,3 +15,4 @@
 - `scripts/` -> Scripts SQL separados por atividade para facilitar a execução no terminal do VSCode.
 - `backups/` -> Pasta onde será salvo o arquivo de backup gerado pelo `pg_dump`.
 # pratica-avaliada-2-abd-fgv
+# pratica-avaliada-2-abd-fgv
